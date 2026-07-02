@@ -41,6 +41,12 @@ On Windows, you can also use:
 .\start.ps1
 ```
 
+If you are using Command Prompt, run:
+
+```cmd
+start.bat
+```
+
 To use another port:
 
 ```powershell
@@ -53,7 +59,7 @@ python .\server.py
 Supported input formats:
 
 ```text
-https://github.com/openai/skills/tree/main/skills/.curated/example-skill
+github.com/owner/repo/tree/main/path/to/skill
 owner/repo:path/to/skill
 owner/repo/path/to/skill
 ```
